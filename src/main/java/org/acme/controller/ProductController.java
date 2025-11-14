@@ -35,6 +35,7 @@ public class ProductController {
     }
 
     @PUT
+    @Path("/{id}")
     @Transactional
     public Response changeProduct(@PathParam("id") Long id, ProductDTO productDTO){
         try{
@@ -48,6 +49,7 @@ public class ProductController {
 
 
     @DELETE
+    @Path("/{id}")
     @Transactional
     public Response removeProduct(@PathParam("id") Long id){
         try{
